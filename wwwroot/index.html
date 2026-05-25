@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Outlook Mail Automation</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Outlook Mail Automation</h1>
+
+        <label>Recipients</label>
+
+        <div id="recipientList"></div>
+
+        <label>Subject</label>
+
+        <input type="text"
+               id="subject"
+               placeholder="Enter subject">
+
+        <label>Body</label>
+
+        <textarea id="body"
+                  placeholder="Enter email content"></textarea>
+
+        <button onclick="sendMail()">
+            Send Mail
+        </button>
+
+        <div id="message"></div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

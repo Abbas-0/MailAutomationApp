@@ -1,0 +1,6 @@
+@MailAutomationApp_HostAddress = http://localhost:5272
+
+GET {{MailAutomationApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
